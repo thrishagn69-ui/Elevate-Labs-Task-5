@@ -1,0 +1,1 @@
+The notebook loads the Wisconsin Diagnostic Breast Cancer dataset using `sklearn.datasets.load_breast_cancer(as_frame=True)` and exports it to `breast_cancer_wisconsin.csv` when run. This dataset is packaged with scikit-learn, so no manual download is required.
